@@ -1,0 +1,276 @@
+/* font styles start */
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+
+
+.roboto-mono-font {
+    font-family: "Roboto Mono", monospace;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* shared styles */
+
+
+.display-flex {
+    display: flex;
+}
+
+.section-title {
+    font-size: 3.20rem;
+    font-weight: 700;
+    font-style: bold;
+    line-height: 50px;
+}
+
+.mini-section-title {
+    font-size: 1.60rem;
+    font-weight: 600;
+    font-style: bold;
+}
+
+.description {
+    font-size: 1rem;
+    font-weight: 300;
+    font-style: normal;
+    color: gray;
+    margin-top: 10px;
+}
+
+.btn-primary {
+    width: 170px;
+    color: white;
+    background-color: rgba(224, 44, 109, 1);
+    padding: 10px 10px;
+    font-size: 0.50rem;
+    border: none;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+main {
+    margin: 0 auto;
+}
+
+main>section {
+    margin-top: 165px;
+    padding: 0 170px;
+}
+
+.card-style {
+    box-shadow: 0 8px 15px gray;
+    padding: 17px 16px;
+    border-radius: 5px;
+
+}
+
+
+/* main styles */
+
+.navbar {
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    max-width: 1440px;
+}
+
+.navbar-link {
+    gap: 30px;
+}
+
+.navbar-link li {
+    list-style: none;
+}
+
+.navbar-link a {
+    text-decoration: none;
+    text-align: center;
+}
+
+header {
+    background-image: url("../images/main-camera.png"), url("../images/Circle\ design.svg");
+    background-position: 950px 230px, 940px 200px;
+    background-repeat: no-repeat;
+    background-size: 330px auto, 380px auto;
+    padding: 20px 120px;
+}
+
+.banner-details {
+    margin-top: 148px;
+    margin-bottom: 160px;
+}
+
+.sponsor {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    border-top: 1px solid gray;
+    border-bottom: 1px solid gray;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 0;
+}
+
+.card-section {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.card-section-h3 {
+    text-align: center;
+}
+
+.card-last-h6 {
+    text-align: right;
+}
+
+.feature-details {
+    gap: 90px;
+}
+
+.feature-text {
+    justify-content: center;
+    justify-content: center;
+    align-items: center;
+}
+
+footer {
+    margin-top: 100px;
+    max-width: 1440px;
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 30px 150px;
+}
+
+.icon-footer {
+    margin-top: 10px;
+    align-items: center;
+    justify-content: center;
+}
+
+/* responsive design  start*/
+
+/* smaller device */
+
+@media screen and (max-width:576px) {
+
+
+    main>section {
+        margin-top: 50px;
+        padding: 0 15px;
+    }
+
+    .section-title {
+        font-size: 2.20rem;
+        font-weight: 600;
+        font-style: bold;
+        line-height: 40px;
+    }
+
+    .mini-section-title {
+        font-size: 1.0rem;
+        font-weight: 500;
+        font-style: bold;
+    }
+
+    .description {
+        font-size: 0.80rem;
+        font-weight: 200;
+        font-style: normal;
+        color: gray;
+        margin-top: 8px;
+    }
+
+    .btn-primary {
+        width: 110px;
+        color: white;
+        background-color: rgba(224, 44, 109, 1);
+        padding: 10px 10px;
+        font-size: 0.50rem;
+        border: none;
+        border-radius: 5px;
+        margin-top: 8px;
+    }
+
+
+    .navbar,
+    .navbar-link,
+    .feature-details {
+        flex-direction: column;
+    }
+
+    header {
+        background-image: url("../images/main-camera.png"), url("../images/Circle\ design.svg");
+        background-position: 140px 600px, 140px 600px;
+        background-repeat: no-repeat;
+        background-size: 120px auto, 120px auto;
+        padding: 10px 10px;
+    }
+
+    .banner-details {
+        margin-top: 20px;
+        margin-bottom: 180px;
+        text-align: center;
+        justify-content: center;
+    }
+
+    .sponsor {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        border-top: 1px solid gray;
+        border-bottom: 1px solid gray;
+        justify-content: center;
+        align-items: center;
+        padding: 10px 10px;
+    }
+
+    .card-section {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        gap: 15px;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .card-section-h3 {
+        text-align: center;
+    }
+
+    .feature-details {
+        gap: 10px;
+    }
+
+    .feature-details img {
+        max-width: 150px;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .feature-text {
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+
+    footer {
+        margin-top: 70px;
+        max-width: 100%;
+        background-color: black;
+        color: white;
+        text-align: center;
+        padding: 10px 10px;
+    }
+
+    .icon-footer {
+        margin-top: 7px;
+        align-items: center;
+        justify-content: center;
+    }
+}
